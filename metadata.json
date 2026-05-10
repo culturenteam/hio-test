@@ -1,0 +1,5 @@
+{
+  "name": "AI Website Content Manager",
+  "description": "A platform for small businesses to manage their website content using a traditional CMS and a conversational AI agent. The AI agent can update website content like text and prices based on natural language commands, but cannot alter the website's design or layout.",
+  "requestFramePermissions": []
+}
